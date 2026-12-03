@@ -2,7 +2,7 @@
 /**
  * Plugin Name: XML Sitemap Generator (xsmg)
  * Description: Serves a Google News sitemap with the newest posts published within the last 48 hours (up to 1000 URLs), cached for 30 minutes.
- * Version: 1.7.0
+ * Version:           1.7.1
  * Requires at least: 7.0
  * Tested up to: 7.1
  * Requires PHP: 8.0
